@@ -1,4 +1,4 @@
-# Masterthesis-SteuerungVonSprachmodellenF-rExplorativeDatenanalysen
+# Masterthesis-SteuerungVonSprachmodellenFuerExplorativeDatenanalysen
 Code zur Masterthesis: Steuerung von Sprachmodellen für explorative Datenanalysen
 
 Dieses Repository beinhaltet den Code zu der zugehörigen Masterthesis mit dem Titel "Steuerung von Sprachmodellen für explorative Datenanalysen". Das Repository ist unterteilt in: 
